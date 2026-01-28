@@ -1,0 +1,14 @@
+# Ignore heavy dependencies
+node_modules/
+dist/
+build/
+.expo/
+
+# Ignore Python environments
+venv/
+.venv/
+__pycache__/
+*.pyc
+
+# Ignore environment secrets
+.env
